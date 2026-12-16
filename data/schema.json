@@ -1,0 +1,66 @@
+{
+  "repo": "ecommerce-jewelry-purchase-history-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "jewelry.parquet",
+      "rows": 95911,
+      "bytes": 2004833,
+      "columns": [
+        {
+          "column": "2018-12-01 11:40:29 UTC",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1924719191579951782",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1842195256808833386",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1806829201890738522",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "jewelry.earring",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "0",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "561.51",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "1515915625207851155",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column09",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "red",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "gold",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "diamond",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
